@@ -1,0 +1,19 @@
+{%- comment -%}
+  Thumbnail gallery. Each thumbnail opens the full-size image in a new window.
+  Usage: {% include photo-gallery.html folder=page.photo_folder photos=page.photos.some_group %}
+  Each photo: { file: name.jpg, alt: "Description", caption: "Optional caption" }
+  Thumbnails are expected at <folder>/thumbs/<file>.
+{%- endcomment -%}
+<div class="photo-gallery">
+  {%- for photo in include.photos %}
+  <figure class="photo-gallery__item">
+    <a href="{{ include.folder | append: '/' | append: photo.file | relative_url }}" target="_blank" rel="noopener">
+      <img src="{{ include.folder | append: '/thumbs/' | append: photo.file | relative_url }}" alt="{{ photo.alt }}" loading="lazy">
+      <span class="visually-hidden"> (opens full size in a new window)</span>
+    </a>
+    {%- if photo.caption %}
+    <figcaption>{{ photo.caption }}</figcaption>
+    {%- endif %}
+  </figure>
+  {%- endfor %}
+</div>
