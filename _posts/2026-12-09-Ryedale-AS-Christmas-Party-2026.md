@@ -2,7 +2,7 @@
 title: Ryedale Aquarist Society Christmas Party 2026
 author: Becky
 show_author_profile: true
-category: news
+category: club
 ---
 
 This week the club members got together at Pickering Memorial Hall for a fun and festive evening. We started by exchanging Christmas cards and laying out our buffet food and raffle prizes into wonderful and tempting displays.
