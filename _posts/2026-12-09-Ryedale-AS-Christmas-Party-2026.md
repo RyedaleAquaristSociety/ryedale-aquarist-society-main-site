@@ -24,17 +24,17 @@ photos:
       caption: A well-loaded plate
     - file: members-at-quiz-table.jpg
       alt: Club members gathered round a table working on the quiz
-      caption: Teams hard at work on David's quiz
+      caption: Members feasting while hard at work on Sue's quiz
   doodles:
     - file: sparrow-sketch.jpg
       alt: Biro sketch of a sparrow among leaves
-      caption: A sparrow
+      caption: A House Sparrow
     - file: bad-flagfish-sketch.jpg
-      alt: Biro sketch of a flagfish
-      caption: A (bad) flagfish
+      alt: Biro sketch of a Flagfish
+      caption: A (bad) Flagfish
     - file: loach-sketch.jpg
       alt: Biro sketch of a loach
-      caption: A loach
+      caption: A generic Loach
 ---
 
 This week the club members got together at Pickering Memorial Hall for a fun and festive evening. We started by exchanging Christmas cards and laying out our buffet food and raffle prizes into wonderful and tempting displays.
